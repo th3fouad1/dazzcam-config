@@ -18,7 +18,7 @@
       "play_store_url": "https://play.google.com/store/apps/details?id=com.vintagelab.camera"
     },
     "features": {
-      "all_free": false,
+      "all_free": true,
       "show_pro_banner": true,
       "share_rewards_enabled": true,
       "points_per_share": 10,
