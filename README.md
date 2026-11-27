@@ -1,0 +1,35 @@
+# dazzcam-config
+
+Remote config for the Dazz Cam Android app. The app reads `config.json` from:
+
+1. `https://raw.githubusercontent.com/th3fouad1/dazzcam-config/main/config.json` (primary, updates within ~5 minutes)
+2. `https://cdn.jsdelivr.net/gh/th3fouad1/dazzcam-config@main/config.json` (backup, can lag up to ~12 hours)
+3. The last valid file saved on the phone
+4. The defaults built into the app
+
+An invalid file (broken JSON, or no `app_config` object) is ignored, and the phone keeps its last good one.
+Always check the JSON is valid before you commit (e.g. paste it into https://jsonlint.com).
+A key you leave out keeps the app's default.
+
+## Keys
+
+| Section | Key | Meaning |
+|---|---|---|
+| force_update | min_version_code | Builds below this are blocked until they update |
+| force_update | latest_version_code | Builds below this get an "Update" dialog |
+| force_update | is_mandatory | true: builds below latest_version_code are blocked too |
+| force_update | title, message, update_url, positive_button, negative_button | Texts and link (empty = app defaults) |
+| play_store_protection | is_active | true: release builds not installed from Google Play are blocked (debug builds never are) |
+| play_store_protection | title, message, button_text, play_store_url | Texts and link of the block screen |
+| features | all_free | true: every camera is free for everyone (ads unchanged) |
+| features | show_pro_banner | Pro card on top of the camera picker |
+| features | share_rewards_enabled, points_per_share, share_daily_limit, points_unlock_cost, points_unlock_hours | Share-the-app points |
+| ads | show_ads | Master switch for every ad |
+| ads | show_banner, show_interstitial, show_native, show_app_open | One switch per format |
+| ads | interstitial_click_interval, interstitial_min_seconds, interstitial_grace_sessions | Interstitial pacing |
+| ads | native_every | One native ad after every N gallery photos (12 = after 4 rows) |
+| ads | app_open_min_background_seconds, app_open_min_interval_seconds | App Open pacing |
+| ads | reward_unlock_hours, reward_fallback_grant | Rewarded unlock |
+| ads | banner_id, interstitial_id, rewarded_id, native_id, app_open_id | Ad unit IDs (`ca-app-pub-…/…`). Empty = the IDs built into the app. Ignored in debug builds. The AdMob App ID (`~`) cannot be set here. |
+| legal | privacy_policy_url, contact_email | Shown in Settings when set |
+| legal | share_message | Replaces the share text (put the store link in it) |
