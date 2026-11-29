@@ -1,12 +1,12 @@
 {
   "app_config": {
     "force_update": {
-      "min_version_code": 1,
-      "latest_version_code": 1,
+      "min_version_code": 2,
+      "latest_version_code": 2,
       "is_mandatory": false,
       "title": "Update available",
       "message": "A new version of Dazz Cam is ready with new cameras and fixes.",
-      "update_url": "https://play.google.com/store/apps/details?id=com.dazz.cam.vintage.camera",
+      "update_url": "https://www.google.com",
       "positive_button": "Update now",
       "negative_button": "Later"
     },
