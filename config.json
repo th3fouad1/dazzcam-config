@@ -27,7 +27,7 @@
       "points_unlock_hours": 24
     },
     "ads": {
-      "show_ads": true,
+      "show_ads": false,
       "show_banner": true,
       "show_interstitial": true,
       "show_native": true,
