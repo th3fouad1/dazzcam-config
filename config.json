@@ -27,7 +27,7 @@
       "points_unlock_hours": 24
     },
     "ads": {
-      "show_ads": false,
+      "show_ads": true,
       "show_banner": true,
       "show_interstitial": true,
       "show_native": true,
@@ -40,11 +40,11 @@
       "app_open_min_interval_seconds": 240,
       "reward_unlock_hours": 24,
       "reward_fallback_grant": true,
-      "banner_id": "",
-      "interstitial_id": "",
-      "rewarded_id": "",
-      "native_id": "",
-      "app_open_id": ""
+      "banner_id": "ca-app-pub-7700910344505451/6096190270",
+      "interstitial_id": "ca-app-pub-7700910344505451/4783108600",
+      "rewarded_id": "ca-app-pub-7700910344505451/2493208374",
+      "native_id": "ca-app-pub-7700910344505451/9843863594",
+      "app_open_id": "ca-app-pub-7700910344505451/9609281068"
     },
     "legal": {
       "privacy_policy_url": "https://th3fouad1.github.io/dazzcam-config/privacy-policy.html",
