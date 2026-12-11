@@ -32,7 +32,7 @@
       "show_interstitial": true,
       "show_native": true,
       "show_app_open": true,
-      "interstitial_click_interval": 2,
+      "interstitial_click_interval": 1,
       "interstitial_min_seconds": 60,
       "interstitial_grace_sessions": 0,
       "native_every": 12,
