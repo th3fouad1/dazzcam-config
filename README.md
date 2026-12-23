@@ -1,6 +1,6 @@
 # dazzcam-config
 
-Remote config for the Dazz Cam Android app. The app reads `config.json` from:
+Remote config for the Dazz Cam Android app. **Version 1.0.0 reads `config.json`; version 1.1.0 and later read `config-V2.json`** (same keys, same places). The app reads its file from:
 
 1. `https://raw.githubusercontent.com/th3fouad1/dazzcam-config/main/config.json` (primary, updates within ~5 minutes)
 2. `https://cdn.jsdelivr.net/gh/th3fouad1/dazzcam-config@main/config.json` (backup, can lag up to ~12 hours)
