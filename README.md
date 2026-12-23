@@ -11,6 +11,11 @@ An invalid file (broken JSON, or no `app_config` object) is ignored, and the pho
 Always check the JSON is valid before you commit (e.g. paste it into https://jsonlint.com).
 A key you leave out keeps the app's default.
 
+## Testing
+
+`config-test.json` is the file for test builds (debug, or a release built with `-PtestAds`). It has only Google's test ad units.
+Change that file to test; `config.json` is live for real users.
+
 ## Keys
 
 | Section | Key | Meaning |
@@ -22,14 +27,15 @@ A key you leave out keeps the app's default.
 | play_store_protection | is_active | true: release builds not installed from Google Play are blocked (debug builds never are) |
 | play_store_protection | title, message, button_text, play_store_url | Texts and link of the block screen |
 | features | all_free | true: every camera is free for everyone (ads unchanged) |
-| features | show_pro_banner | Pro card on top of the camera picker |
+| features | show_pro_banner | Version 1.0.0 only: Pro card on top of the camera picker (Pro was removed in 1.1.0) |
 | features | share_rewards_enabled, points_per_share, share_daily_limit, points_unlock_cost, points_unlock_hours | Share-the-app points |
 | ads | show_ads | Master switch for every ad |
 | ads | show_banner, show_interstitial, show_native, show_app_open | One switch per format |
+| ads | show_picker_banner | Banner under the camera picker, from 1.1.0 (needs show_banner true as well) |
 | ads | interstitial_click_interval, interstitial_min_seconds, interstitial_grace_sessions | Interstitial pacing |
 | ads | native_every | One native ad after every N gallery photos (12 = after 4 rows) |
 | ads | app_open_min_background_seconds, app_open_min_interval_seconds | App Open pacing |
 | ads | reward_unlock_hours, reward_fallback_grant | Rewarded unlock |
-| ads | banner_id, interstitial_id, rewarded_id, native_id, app_open_id | Ad unit IDs (`ca-app-pub-…/…`). Empty = the IDs built into the app. Ignored in debug builds. The AdMob App ID (`~`) cannot be set here. |
+| ads | banner_id, interstitial_id, rewarded_id, native_id, app_open_id | Ad unit IDs (`ca-app-pub-…/…`). Empty or invalid = no ad of that format from 1.1.0 (1.0.0 shows the built-in ID). Ignored in debug builds. The AdMob App ID (`~`) cannot be set here. |
 | legal | privacy_policy_url, contact_email | Shown in Settings when set |
 | legal | share_message | Replaces the share text (put the store link in it) |
