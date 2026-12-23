@@ -36,7 +36,7 @@
       "interstitial_click_interval": 1,
       "interstitial_min_seconds": 10,
       "interstitial_grace_sessions": 0,
-      "native_every": 3,
+      "native_every": 12,
       "app_open_min_background_seconds": 5,
       "app_open_min_interval_seconds": 10,
       "reward_unlock_hours": 24,
