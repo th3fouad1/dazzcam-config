@@ -14,6 +14,7 @@ A key you leave out keeps the app's default.
 ## Testing
 
 `config-test.json` is the file for test builds (debug, or a release built with `-PtestAds`). It has only Google's test ad units.
+`config-test-applovin.json` is the same for AppLovin (`-PtestAds=applovin` builds): AppLovin's public demo SDK key and placeholder ad units until the real MAX IDs are put in.
 Change that file to test; `config.json` is live for real users.
 
 ## Keys
