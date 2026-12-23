@@ -37,5 +37,8 @@ Change that file to test; `config.json` is live for real users.
 | ads | app_open_min_background_seconds, app_open_min_interval_seconds | App Open pacing |
 | ads | reward_unlock_hours, reward_fallback_grant | Rewarded unlock |
 | ads | banner_id, interstitial_id, rewarded_id, native_id, app_open_id | Ad unit IDs (`ca-app-pub-…/…`). Empty or invalid = no ad of that format from 1.1.0 (1.0.0 shows the built-in ID). Ignored in debug builds. The AdMob App ID (`~`) cannot be set here. |
+| ads | provider | From 1.1.0: `"admob"` (default) = AdMob alone; `"applovin"` = AppLovin MAX, where AppLovin, AdMob, Unity Ads, Liftoff (Vungle) and Meta bid. Applies the next time the app is started from closed |
+| ads.applovin | sdk_key | AppLovin SDK key. Empty = the app stays on AdMob |
+| ads.applovin | banner_id, interstitial_id, rewarded_id, native_id, app_open_id | MAX ad unit IDs (16 characters). Empty or invalid = no ad of that format while on AppLovin |
 | legal | privacy_policy_url, contact_email | Shown in Settings when set |
 | legal | share_message | Replaces the share text (put the store link in it) |

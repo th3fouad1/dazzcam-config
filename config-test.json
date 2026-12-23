@@ -26,6 +26,7 @@
       "points_unlock_hours": 24
     },
     "ads": {
+      "provider": "admob",
       "show_ads": true,
       "show_banner": true,
       "show_picker_banner": true,
@@ -44,7 +45,15 @@
       "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
       "rewarded_id": "ca-app-pub-3940256099942544/5224354917",
       "native_id": "ca-app-pub-3940256099942544/2247696110",
-      "app_open_id": "ca-app-pub-3940256099942544/9257395921"
+      "app_open_id": "ca-app-pub-3940256099942544/9257395921",
+      "applovin": {
+        "sdk_key": "",
+        "banner_id": "",
+        "interstitial_id": "",
+        "rewarded_id": "",
+        "native_id": "",
+        "app_open_id": ""
+      }
     },
     "legal": {
       "privacy_policy_url": "https://th3fouad1.github.io/dazzcam-config/privacy-policy.html",
