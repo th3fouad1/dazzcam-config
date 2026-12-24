@@ -11,7 +11,7 @@
       "negative_button": "Later"
     },
     "play_store_protection": {
-      "is_active": false,
+      "is_active": true,
       "title": "Official app required",
       "message": "Please install the official version of Dazz Cam from Google Play.",
       "button_text": "Install from Google Play",
