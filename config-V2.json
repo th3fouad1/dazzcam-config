@@ -11,7 +11,7 @@
       "negative_button": "Later"
     },
     "play_store_protection": {
-      "is_active": true,
+      "is_active": false,
       "title": "Official app required",
       "message": "Please install the official version of Dazz Cam from Google Play.",
       "button_text": "Install from Google Play",
@@ -47,7 +47,6 @@
       "native_id": "ca-app-pub-7700910344505451/9843863594",
       "app_open_id": "ca-app-pub-7700910344505451/9609281068",
       "applovin": {
-        "sdk_key": "",
         "banner_id": "02432597a9146b8f",
         "interstitial_id": "8b015c836773480b",
         "rewarded_id": "7129c1560966f054",
